@@ -52,9 +52,7 @@ echo "Backend URL detected: $BACKEND_URL"
 
 cd ..
 
-cp frontend/index.template.js frontend/index.js
-
-sed -i "s|API_URL_PLACEHOLDER|$BACKEND_URL|g" frontend/index.js
+sed -i "s|^let API_URL = .*|let API_URL = \"$BACKEND_URL\";|" frontend/index.js
 
 ############################################
 ### Frontend image build and push to ACR ###
