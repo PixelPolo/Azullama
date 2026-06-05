@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Azullama Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <h1>Azullama Chat</h1>
+
+    <!-- Conversation ID -->
+    <div class="conversation">
+      <div class="conversation-id">
+        <label>Conversation ID:</label>
+        <select id="conversationId"></select>
+        <button onclick="newConversation()">New</button>
+        <button onclick="loadHistory()">Load</button>
+      </div>
+    </div>
+
+    <!-- Chat -->
+    <div id="chat"></div>
+
+    <!-- Input -->
+    <div class="input-area">
+      <input id="message" type="text" placeholder="Type your message..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>
